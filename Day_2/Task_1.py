@@ -1,6 +1,7 @@
 #Student Class
 
 class Student:
+
     def __init__(self, name, roll):
         self.name = name
         self.roll = roll
@@ -14,7 +15,7 @@ print(student.marks)
 
 
 
-#Student Class with __init__ 
+#Student Class with __init__
 
 class Student:
     def __init__(self, name, roll_number):
